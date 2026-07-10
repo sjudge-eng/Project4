@@ -4,8 +4,8 @@
     },
     "forwardPorts": [8080],
     "containerEnv": {
-        "API_SPORTS_KEY": "39c3dcbd1082074a062f0164b957d9f6",
-        "MONGODB_URI": "mongodb+srv://shanejudge11_db_user:LDvcj0ot5NiGetKC@cluster0.43if3q1.mongodb.net/?appName=Cluster0"
+        "API_SPORTS_KEY": "[APIKEY]",
+        "MONGODB_URI": "[URI]"
     },
     "postCreateCommand": "catalina.sh run"
 }
